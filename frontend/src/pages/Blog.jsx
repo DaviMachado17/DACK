@@ -38,7 +38,7 @@ export default function Blog() {
         <div className="eyebrow mb-4">Blog · Voluntariado & Solidariedade</div>
         <h1 className="font-heading text-5xl md:text-7xl font-medium text-primary tracking-tight max-w-4xl leading-[1.05]">
           Todas as histórias <br />
-          <span className="italic text-brand-green">em um só lugar.</span>
+          <span className="italic text-brand-green">num só lugar.</span>
         </h1>
 
         <div className="mt-12 flex flex-wrap gap-3" data-testid="blog-filters">

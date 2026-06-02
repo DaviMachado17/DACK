@@ -13,12 +13,12 @@ export default function Sobre() {
           <p className="text-lg text-foreground/80 leading-relaxed mb-5">
             A Escola Profissional da Figueira da Foz — INTEP acredita que a formação
             técnica só cumpre o seu propósito quando se traduz em impacto real. Por isso,
-            cada turma é desafiada a pegar no que aprende e devolvê-lo à comunidade.
+            cada turma é desafiada a pegar naquilo que aprende e devolvê-lo à comunidade.
           </p>
           <p className="text-lg text-foreground/80 leading-relaxed">
             Este blog foi criado pelos alunos para reunir, num só lugar, as histórias dos
             projetos de voluntariado e solidariedade que nascem dentro das salas de aula —
-            e que fazem diferença fora delas.
+            e que fazem a diferença fora delas.
           </p>
         </div>
         <div className="md:col-span-5">
@@ -45,7 +45,7 @@ export default function Sobre() {
           <Pillar
             icon={<Users className="text-brand-green" size={26} />}
             title="Turmas envolvidas"
-            body="As 4 turmas em destaque neste blog representam cursos distintos mas partilham o mesmo compromisso: pôr o conhecimento técnico ao serviço das pessoas."
+            body="As 4 turmas em destaque neste blog representam cursos distintos, mas partilham o mesmo compromisso: pôr o conhecimento técnico ao serviço das pessoas."
           />
           <Pillar
             icon={<HeartHandshake className="text-brand-orange" size={26} />}
